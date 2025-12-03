@@ -14,3 +14,8 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+I'm Ben, a software engineer based in Boston, MA. Here are some things that I have worked on or am still working on:
+- Gemini Keyword Analyzer
+- [BookmarkViz](https://github.com/benaronson-acn/bookmarkviz)
+- parkingfree
+- masssave
